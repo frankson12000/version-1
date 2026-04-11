@@ -1,0 +1,4 @@
+1`. Initialisatio git Init
+staging
+git add <filename> to stage one file.
+git add . <to stage all first>
