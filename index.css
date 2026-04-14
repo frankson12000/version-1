@@ -15,8 +15,11 @@ header {
     padding: 1rem;
 }
 .hero {
+    background-color: azure;
+    color: white;
     min-height: 50vh;
 }
+
 .features {
     background-color: brown;
     color: white;
