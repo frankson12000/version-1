@@ -14,3 +14,18 @@ header {
     color: black;
     padding: 1rem;
 }
+.hero {
+    min-height: 50vh;
+}
+.features {
+    background-color: brown;
+    color: white;
+}
+.contact {
+    background-color: green;
+    color: white;
+}
+footer {
+    background-color: aquamarine;
+    color: white;
+}
